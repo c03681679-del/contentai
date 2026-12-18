@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c03681679-del.github.io/contentai/sitemap.xml
