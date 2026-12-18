@@ -1,0 +1,14 @@
+name = "contentai-api"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+AI_BASE_URL = "https://api.groq.com/openai/v1"
+AI_MODEL = "openai/gpt-oss-120b"
+ALLOWED_ORIGIN = "https://c03681679-del.github.io"
+GLOBAL_DAILY_CAP = "800"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "contentai"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
